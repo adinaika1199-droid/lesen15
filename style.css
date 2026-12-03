@@ -1,0 +1,67 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#fff;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:20px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+.container{
+    width:640px;
+    display:grid;
+    grid-template-columns:2fr 1fr;
+    gap:16px;
+}
+
+/* Жалпы стиль */
+.box{
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:36px;
+    font-weight:bold;
+}
+
+/* Биринчи бөлүк */
+.b1{
+    height:360px;
+    float:left;
+}
+
+.b2,.b3,.b4,.b5,.b8,.b9{
+    height:172px;
+}
+
+.b2{
+    margin-bottom:16px;
+}
+
+/* Экинчи бөлүк */
+.b6{
+    height:360px;
+}
+
+.b4{
+    margin-bottom:16px;
+}
+
+/* Үчүнчү бөлүк */
+.b7{
+    height:360px;
+}
+
+.b8{
+    margin-bottom:16px;
+}
